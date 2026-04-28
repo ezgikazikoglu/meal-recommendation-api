@@ -1,0 +1,29 @@
+[
+  {
+    "name": "tavuk pilav",
+    "ingredients": ["tavuk", "pirinç", "tuz"]
+  },
+
+  {
+    "name": "menemen",
+    "ingredients": ["yumurta", "domates", "biber"]
+  },
+  
+  {"name":"etli nohut",
+    "ingredients":["nohut","et","sıvıyağ","tuz","soğan"]
+  },
+
+  {"name":"şehriye salatası",
+    "ingredients":["şehriye","marul","sıvıyağ","tuz","salatalık","domates"]
+  },
+
+  {"name":"etli ekmek",
+    "ingredients":["kıyma","domates","biber","tuz","soğan","un","su","maya"]
+  },
+
+
+  {"name":"mercimek çorbası",
+    "ingredients":["mercimek","su","sıvıyağ","tuz","soğan"]
+  }
+
+]
